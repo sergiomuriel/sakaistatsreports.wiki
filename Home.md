@@ -49,7 +49,7 @@ These configuration steps are meant for every site. Screenshots are from Sakai 1
 
  <img src="/sergiomuriel/sakaistatsreports/tree/master/doc/img/config01.png"/>
 
-![config01](https://github.com/sergiomuriel/sakaistatsreports/tree/master/doc/img/config01.png)
+![config01](config01.png)
  
 2.	Click on Instructor role:
  ![config02](https://github.com/sergiomuriel/sakaistatsreports/tree/master/doc/img/config02.png)
